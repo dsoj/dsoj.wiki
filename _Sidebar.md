@@ -1,5 +1,4 @@
 # English
-## Get Started
 * [Welcome](Welcome)
 * [Installation](Installation)
 * [Project Structure](Project-Structure)
