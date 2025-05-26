@@ -1,0 +1,1 @@
+> [Installation](https://github.com/dsoj/dsoj/wiki/Installation) - [Home](https://github.com/dsoj/dsoj/wiki)
