@@ -1,1 +1,1 @@
-> [Installation](https://github.com/dsoj/dsoj/wiki/Installation) - [Home](https://github.com/dsoj/dsoj/wiki)
+> [Repository](https://github.com/dsoj/dsoj) - [Installation](https://github.com/dsoj/dsoj/wiki/Installation) - [Home](https://github.com/dsoj/dsoj/wiki)
