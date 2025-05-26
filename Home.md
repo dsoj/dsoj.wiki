@@ -1,5 +1,7 @@
 Welcome to the dsoj wiki!
 
+DSOJ is an Online Judge platform developed by DSCS-Club, designed to meet the needs of coding enthusiasts. It supports technical growth, learning, culture, and beliefs, providing a space where coders can improve both their skills and sense of identity.
+
 ## Pre-requisite knowledge
 Our application powered by:
 - Next.js 15
