@@ -1,5 +1,7 @@
 # Installation
 
+TW [繁體中文](安裝) | EN [English](Installation) 
+
 ## System Requirements
 Before you begin, make sure your system meets the following requirements:
 - OS: macOS, Linux, or Windows (including WSL).
