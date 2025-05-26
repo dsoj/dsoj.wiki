@@ -1,6 +1,6 @@
 # Installation
 
-TW [繁體中文](安裝) | EN [English](Installation) 
+> EN [English](Installation) | TW [繁體中文](安裝) 
 
 ## System Requirements
 Before you begin, make sure your system meets the following requirements:
