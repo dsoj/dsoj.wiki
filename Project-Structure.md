@@ -2,7 +2,7 @@
 
 > EN [English](Project-Structure) | TW [繁體中文](專案架構)
 
-DSOJ is built on the **Next.js App Router** architecture. All frontend and backend code is located under the `src` directory. Below is an overview of each subdirectory and its purpose:
+DSOJ is built on the **Next.js App Router** architecture. All front-end and back-end code is located under the `src` directory. Below is an overview of each subdirectory and its purpose:
 
 ```
 src
@@ -44,7 +44,7 @@ src
 
 ## `app/`
 
-The `app/` directory is the root of the Next.js App Router, responsible for defining both frontend page routes and backend API routes.
+The `app/` directory is the root of the Next.js App Router, responsible for defining both front-end page routes and back-end API routes.
 
 ---
 
@@ -55,9 +55,9 @@ Each subfolder containing a `page.tsx` file corresponds to a browser-accessible 
 ### Common File Structure
 
 - `page.tsx`: The entry point of the route
-- `Home.tsx` or other client components: Child components for organizing complex UI sections
+- `Home.tsx` or other client components: Child components for organising complex UI sections
 - `layout.tsx` *(optional)*: Defines shared layout structure, such as navbar or footer
-- `loading.tsx` *(optional)*: Displayed while the page is loading asynchronously
+- `loading.tsx` *(optional)*: Displayed whilst the page is loading asynchronously
 - `error.tsx` *(optional)*: Displayed if the page encounters an error
 
 ---
